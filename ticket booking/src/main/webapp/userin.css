@@ -1,0 +1,55 @@
+@charset "UTF-8";
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction:column;
+}
+.userd
+{
+    height:600px;
+    width: 600px;
+    background-color:lightgray;
+    display: flex;
+    justify-content: center;
+
+}
+#title
+{
+    margin-top: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size:20px ;
+}
+.use p{
+    margin: 0;
+    padding: 0;
+    margin-bottom: 10px;
+  
+}
+
+#fr label,input{
+    display: block;
+     margin-left: 10px;
+}
+#la
+{
+    margin-top: 20px;
+}
+#pay
+{
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 20px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    margin-left: 50px;
+    cursor: pointer;
+    margin-top: 50px;
+}
+#loading
+{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size:20px ;
+    margin-top: 50px;
+}

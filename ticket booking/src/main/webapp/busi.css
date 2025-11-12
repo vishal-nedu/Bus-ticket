@@ -1,0 +1,282 @@
+@charset "UTF-8";
+body
+{
+    background-color:lightgray;
+}
+.header
+{
+    background-color: rgb(70, 70, 165);
+    font-family: Arial;
+    font-size:40px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 0;
+    position:fixed ;
+    top:0;
+    left: 0;
+    width: 100%;
+}
+.info
+{
+    font-size: 20px;
+}
+
+.mainf
+{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.lainf
+{
+    margin-top: 0px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.filter
+{
+    font-family: Arial;
+    height: 230px;
+    width: 90%;
+    background-color: white;
+    margin-top: 130px;
+    border-radius: 30px;
+    padding-left: 20px;
+    padding-top: 10px;
+}
+.types
+{
+     font-family: Arial;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+.bustt,.comftt,.departt
+{
+    width: 100%;
+    font-family: Arial;
+    font-size: 30px;
+    font-weight: bold;
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    row-gap: 5px;
+    column-gap: 10px;
+}
+.btn
+{
+ 
+    border-radius: 20px;
+     padding-left: 20px;
+    padding-top: 10px;
+    padding-bottom:10px ;
+     padding-right: 20px;
+     
+}
+.btn:hover
+{
+    background-color: blue;
+}
+.fun
+{
+	  margin-top: 130px;
+}
+.resul
+{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+    margin-top: 130px;
+}
+.resull
+{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    height:40px;
+     width: 90%;
+    background-color: white;
+    border-radius: 30px;
+    align-items: center;
+    justify-content: center;
+}
+.inf{
+     font-family: Arial;
+    font-size: 20px;
+    margin-left: 20px;
+    margin-top: 0;
+    margin-bottom: 10px;
+
+}
+.sort
+{
+     font-family: Arial;
+    font-size: 20px;
+    display: flex;
+    justify-content: end;
+}
+.buses
+
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin-bottom: 10px;
+}
+.bus
+{
+     height:200px;
+     width: 90%;
+    background-color: white;
+    border-radius: 20px;
+    margin-top: 30px;
+ 
+}
+.bt
+{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 7px;
+}
+.ratings
+{
+    height:30px;
+    width:60px;
+    border-radius: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;  
+    align-items: end;
+    margin-right: 20px;
+}
+.bt p,.review-cont{
+    margin: 0;
+    padding: 0;
+}
+.ratings p
+{
+    margin: 0;
+    padding: 0;
+
+}
+.rev
+{
+    margin-top: 5px;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: rgb(68, 160, 129);
+}
+.review-cont
+{
+    height: 200px;
+    width:200px;
+    z-index: 1000;
+      position: absolute; 
+    padding: 10px;
+     overflow-y: auto; 
+     margin-right: px;
+      background-color: white;
+}
+.subtitle
+{
+    margin-top: 0;
+}
+
+.bus-title
+{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+.subtitle p{
+    margin: 0;
+    padding: 0;
+    margin-left: 7px;
+}
+.details{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-bottom: 10px;
+}
+.det{
+    height:40px;
+    width: 200px;
+    background-color:rgb(212, 197, 197);
+    margin-left: 10px;
+}
+.det p{
+      margin: 0;
+      padding: 0;
+      white-space: nowrap;
+      overflow: hidden;
+       text-overflow: ellipsis;
+       text-align: center;
+}
+.features
+{
+    display: flex;
+    margin-left: 20px;
+    gap: 30px;
+    align-items: center;
+}
+.feat
+{
+    height: 20px;
+    width: 100px;
+    margin-left: 10px;
+    background-color: rgb(76, 76, 204);
+    color: white;
+    border-radius: 40px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    text-align: center;
+}
+.feat p
+{
+     margin: 0;
+      padding: 0;
+}
+.payment
+{
+    display: flex;
+    margin-left: 20px;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+.amount p{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+}
+.book
+{
+   margin-right: 40px;
+    
+}
+#bo
+{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    border-radius: 40px; 
+    background-color: blue;
+    color:white;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    cursor: pointer;
+
+}
